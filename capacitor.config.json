@@ -1,0 +1,8 @@
+{
+  "appId": "com.violetbooks.app",
+  "appName": "Violet Books",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
